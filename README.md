@@ -131,7 +131,7 @@ claude-hanhua.exe -restore
 ## 词库来源
 
 - 约 6,959 条来自社区项目 [ooac/Claude-desk-cn](https://github.com/ooac/Claude-desk-cn)（macOS 版汉化补丁）
-- 其余为针对 Windows 版 key 体系的批量翻译：v1.0–v1.2 覆盖 Claude 5.1231.2，v1.3.0 补齐 Claude 6.28899.6 新增的 5,941 条（含主进程菜单与壳层两份表）
+- 其余为针对 Windows 版 key 体系的批量翻译：v1.0–v1.2 覆盖 Claude 5.1231.2，v1.3.0 补齐 Claude 6.28899.6 新增的 5,941 条（含主进程菜单与壳层两份表），v1.3.1 补齐 5.1231.2 主表漏译的 6 条（截图授权、SSH known_hosts 提示等），合计 50,146 条
 
 翻译校验规则（每批都跑）：
 

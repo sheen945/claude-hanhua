@@ -28,7 +28,7 @@ var zhGz []byte
 const (
 	targetEntry = "i18n/ja-JP.json"
 	toolName    = "Claude 桌面版一键汉化"
-	toolVer     = "1.3.0"
+	toolVer     = "1.3.1"
 )
 
 // logEmit 由界面层接管，用于把日志实时推到窗口里；为空时直接打印到控制台
